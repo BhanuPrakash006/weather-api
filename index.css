@@ -1,0 +1,202 @@
+
+body{
+    background: url(./shrine.jpg);
+    background-size: 100% 100%;
+    background-attachment: fixed;
+    font-family: "Roboto Condensed", sans-serif;
+    color: darkblue;
+}
+#loadingBar {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    max-width: 400px;
+    height: 20px;
+    background-color: #f3f3f3;
+    border-radius: 10px;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+#loadingBar .bar {
+    height: 100%;
+    width: 0;
+    background-color: #3498db;
+    animation: load 2s linear infinite;
+}
+
+@keyframes load {
+    0% { width: 0; }
+    50% { width: 100%; }
+    100% { width: 0; }
+}
+.searchbar
+{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.searchbarparentdiv{
+    width: 50%;
+    height: fit-content;
+    position: relative;
+}
+.input
+{
+    width: 100%;
+    border-radius: 25px;
+    padding: 10px;
+}
+.searchicon
+{
+    position: absolute;
+    right: 10px;
+    top: 6px;
+}
+.searchicon:hover{
+    cursor: pointer;
+}
+.maincontainerparentdiv{
+    height: 90vh;
+    flex-direction: row;
+}
+.mainleft{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.mainright{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.leftchild{
+    background: rgba(212, 212, 212, 0.4);
+    width: 85%;
+    height: 40vh;
+    margin: auto;
+    border-radius: 15px;
+}
+.currtemp{
+    font-size: larger;
+    backdrop-filter: blur(15px);
+}
+.next5days{
+    backdrop-filter: blur(15px);
+}
+.UpcomingDaysTitle{
+    font-size: x-large;
+}
+#CityName{
+    font-size: xx-large;
+}
+#CityTemp{
+    font-size: x-large;
+}
+.rightrow{
+    height: 27vh;
+    width: 100%;
+}
+.extraMetric{
+    background: rgba(212,212,212,0.4);
+    padding: 5% 2%;
+    width: fit-content;
+    border-radius: 15px;
+    align-items: center;
+    backdrop-filter: blur(15px);
+}
+.rowTwodiv{
+    background: rgba(212,212,212,0.4);
+    width: 45%;
+    height: 85%;
+    border-radius: 15px;
+}
+.AQI{
+    backdrop-filter: blur(15px);
+}
+.sunRiseAndsunSet{
+    backdrop-filter: blur(15px);
+}
+.TodayTemp{
+    background: rgba(212,212,212,0.4);
+    width: fit-content;
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+@media only screen and (max-width:767px)
+{
+    .mainleft{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+    }
+    .mainright{
+        width: 100%;
+    }
+    .maincontainerparentdiv{
+        height: 90vh;
+        flex-direction: column;
+    }
+    .searchbar
+    {
+        width: 100%;
+    }
+    .searchbarparentdiv{
+        width: 85%;
+        height: fit-content;
+        position: relative;
+        justify-content: center;
+        align-items: center;
+    }
+    .currtemp{
+        font-size: larger;
+        backdrop-filter: blur(15px);
+        height: auto;
+    }
+    .next5days{
+        backdrop-filter: blur(15px);
+        height: auto;
+    }
+    .rowOne{
+        flex-wrap: wrap;
+        width: 85%;
+        margin: auto;
+    }
+    .rowTwo{
+        flex-direction: column;
+        gap: 10px;
+        height: 30vh;
+    }
+    .rowTwodiv{
+        background: rgba(212,212,212,0.4);
+        width: 85%;
+        height: 85%;
+        border-radius: 15px;
+    }
+    .rowThree{
+        width: 85%;
+        margin: auto;
+    }
+    .TodayTempParent{
+        width: 100%;
+        flex-wrap: wrap;
+        margin: auto;
+        gap: 10px;
+    }
+}
